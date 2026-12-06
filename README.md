@@ -2,6 +2,8 @@
 
 May Code ist ein Programm für die Entwicklung mit Claude: eine flache Oberfläche um Claude-Sessions, gebaut auf dem Kern von Code-OSS. Dieses Repository enthält nur die Installer. Neue Stände kommen von selbst ins Programm.
 
+May Code ist ein privates Werkzeug und wird ohne Gewähr und ohne Anspruch auf Hilfe weitergegeben.
+
 ## Installieren
 
 1. Unter [Releases](../../releases/latest) die Datei `MayCodeSetup-x64-<Stand>.exe` herunterladen.
